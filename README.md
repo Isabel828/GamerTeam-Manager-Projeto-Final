@@ -1,15 +1,62 @@
-# GamerTeam Manager - Projeto Final
+# GamerTeam Manager
 
-## Como rodar no VS Code
-1. Abra esta pasta no VS Code.
-2. Abra o terminal do VS Code.
-3. Execute: `npm install`
-4. Depois execute: `node sistemaDeGames.js`
+Projeto de linha de comando em **JavaScript / Node.js** para gerenciar jogadores e suas pontuações em memória.
 
-Menu:
-1. Sair
-2. Adicionar jogador
-3. Deletar jogador
-4. Calcular média
-5. Atualizar pontos
-6. Buscar jogador (Busca Linear - Projeto Final da Aula 11)
+## Objetivo
+
+Praticar estruturas de repetição, condicionais, arrays, objetos, funções e busca linear a partir de um cadastro interativo.
+
+## Funcionalidades implementadas
+
+| Opção | Ação |
+| --- | --- |
+| 1 | Sair do programa |
+| 2 | Adicionar jogador (nome, função e pontuação) |
+| 3 | Deletar jogador pelo nome |
+| 4 | Calcular a média das pontuações |
+| 5 | Acrescentar pontos à pontuação de um jogador |
+| 6 | Buscar jogador pelo nome com busca linear |
+
+O nome do jogador é convertido para maiúsculas nas operações de cadastro e busca. A entrada da pontuação passa por validação numérica. **Os registros ficam apenas em memória:** são perdidos ao encerrar a execução.
+
+## Tecnologias
+
+- JavaScript (CommonJS)
+- Node.js
+- Biblioteca [prompt-sync](https://www.npmjs.com/package/prompt-sync) para entradas no terminal
+
+## Instalação e execução
+
+Pré-requisito: Node.js e npm instalados.
+
+```bash
+git clone https://github.com/Isabel828/GamerTeam-Manager-Projeto-Final.git
+cd GamerTeam-Manager-Projeto-Final
+npm install
+node sistemaDeGames.js
+```
+
+No menu exibido, informe o número de uma das seis opções.
+
+## Estrutura principal
+
+```text
+GamerTeam-Manager-Projeto-Final/
+├── sistemaDeGames.js    # Menu e funções do programa
+├── package.json         # Dependência prompt-sync
+├── package-lock.json
+├── README               # Arquivo legado preservado
+└── README.md
+```
+
+## Exemplo de utilização
+
+Escolha `2`, informe nome, função e pontuação. Escolha `6` para buscar o jogador, `4` para conferir a média ou `5` para acrescentar pontos.
+
+## Limitações e possíveis melhorias
+
+- Os dados não são persistidos em arquivo ou banco de dados.
+- Não há suíte automatizada de testes no repositório.
+- Pode ser interessante reforçar as validações, tratar nomes repetidos e adicionar testes antes de ampliar o sistema.
+
+**Autoria:** projeto acadêmico publicado por Isabel Conceição Sousa. Esta atualização altera somente a documentação.
