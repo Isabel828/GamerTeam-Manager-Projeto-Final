@@ -2,6 +2,10 @@
 
 Projeto de linha de comando em **JavaScript / Node.js** para gerenciar jogadores e suas pontuações em memória.
 
+<img src="docs/execucao.png" alt="Execução real do GamerTeam Manager no terminal" width="820">
+
+*Execução real no terminal: cadastro de jogadores, atualização de pontos, média da equipe e busca.*
+
 ### Objetivo
 
 Praticar estruturas de repetição, condicionais, arrays, objetos, funções e busca linear a partir de um cadastro interativo.

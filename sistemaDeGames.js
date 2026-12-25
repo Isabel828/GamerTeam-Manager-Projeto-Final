@@ -24,12 +24,12 @@ function mostrarJogadores(){
 
 }
 function mostrarOpcoes(){
-    console.log("1-SAIR");
-    console.log("2-ADICIONAR JOGADOR");
-    console.log("3-DELETAR");
-    console.log("4- cacular média");
-    console.log("5 - Atualizar Pontos");
-    console.log("6 - Buscar Jogador");
+    console.log("1 - Sair");
+    console.log("2 - Adicionar jogador");
+    console.log("3 - Deletar jogador");
+    console.log("4 - Calcular média");
+    console.log("5 - Atualizar pontos");
+    console.log("6 - Buscar jogador");
 
 }
 
@@ -77,7 +77,7 @@ function adicionarJogador(){
                 }  else{
             time.push(jogador);
 
-                console.log("JOGADOR ADICONADO COM SUCESSSO!! " + jogador.nome);
+                console.log("JOGADOR ADICIONADO COM SUCESSO! " + jogador.nome);
                     
                 }
 
