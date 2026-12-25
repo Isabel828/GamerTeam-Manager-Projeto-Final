@@ -1,12 +1,12 @@
-# GamerTeam Manager
+## GamerTeam Manager
 
 Projeto de linha de comando em **JavaScript / Node.js** para gerenciar jogadores e suas pontuações em memória.
 
-## Objetivo
+### Objetivo
 
 Praticar estruturas de repetição, condicionais, arrays, objetos, funções e busca linear a partir de um cadastro interativo.
 
-## Funcionalidades implementadas
+### Funcionalidades implementadas
 
 | Opção | Ação |
 | --- | --- |
@@ -19,13 +19,13 @@ Praticar estruturas de repetição, condicionais, arrays, objetos, funções e b
 
 O nome do jogador é convertido para maiúsculas nas operações de cadastro e busca. A entrada da pontuação passa por validação numérica. **Os registros ficam apenas em memória:** são perdidos ao encerrar a execução.
 
-## Tecnologias
+### Tecnologias
 
 - JavaScript (CommonJS)
 - Node.js
 - Biblioteca [prompt-sync](https://www.npmjs.com/package/prompt-sync) para entradas no terminal
 
-## Instalação e execução
+### Instalação e execução
 
 Pré-requisito: Node.js e npm instalados.
 
@@ -38,25 +38,26 @@ node sistemaDeGames.js
 
 No menu exibido, informe o número de uma das seis opções.
 
-## Estrutura principal
+### Estrutura principal
 
 ```text
 GamerTeam-Manager-Projeto-Final/
 ├── sistemaDeGames.js    # Menu e funções do programa
 ├── package.json         # Dependência prompt-sync
 ├── package-lock.json
-├── README               # Arquivo legado preservado
 └── README.md
 ```
 
-## Exemplo de utilização
+### Exemplo de utilização
 
 Escolha `2`, informe nome, função e pontuação. Escolha `6` para buscar o jogador, `4` para conferir a média ou `5` para acrescentar pontos.
 
-## Limitações e possíveis melhorias
+### Limitações e próximos passos
 
 - Os dados não são persistidos em arquivo ou banco de dados.
 - Não há suíte automatizada de testes no repositório.
-- Pode ser interessante reforçar as validações, tratar nomes repetidos e adicionar testes antes de ampliar o sistema.
+- Próximos passos: tratar nomes repetidos, persistir os dados em arquivo JSON e adicionar testes automatizados.
 
-**Autoria:** projeto acadêmico publicado por Isabel Conceição Sousa. Esta atualização altera somente a documentação.
+### Autora
+
+Isabel Conceição Sousa · [LinkedIn](https://www.linkedin.com/in/isabel-sousa-49b588197) · [GitHub](https://github.com/Isabel828)
